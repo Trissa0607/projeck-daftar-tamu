@@ -1,17 +1,15 @@
-# projek_uts
+# Projeck Daftar Tamu
 
-A new Flutter project.
+Aplikasi manajemen daftar tamu berbasis Flutter.
 
-## Getting Started
+## Akun Uji Coba (Login)
 
-This project is a starting point for a Flutter application.
+Gunakan kredensial berikut untuk masuk dan menguji fitur aplikasi:
 
-A few resources to get you started if this is your first Flutter project:
+### 1. Akun Admin (Akses Fitur Lengkap)
+* **Email:** `imamalasri88@gmail.com`
+* **Password:** `Imamalasri1`
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 2. Akun Staff
+* **Email:** `trissa@gmail.com`
+* **Password:** `12345678`
